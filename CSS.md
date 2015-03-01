@@ -106,9 +106,63 @@ Para seleccionar una sola linea de toda la página
 |![](http://i.gyazo.com/8b9ce5ca7ab52ee5a14abf1720f08450.png)|
 |------------------------------------------------------------|
 
-##### Modelo de cajas
+##### **Modelo de cajas**
+
+**Fundamentos**
+
+El modelos de cajas es el elemento fundamental de CSS porque determina la composición de la página web. Todos los elementos que se insertan en el documento HTML se representan automaticamente mediante cajas rectangulares(excepto head)
+
+En principio son cajas invisibles salvo que les asignemos bordes o color de fondo, para comprobar su apariencia podemos aplicarle bordes.
+
+Las partes que componen cada caja y su orden de visualización son las siguientes:
+1. Contenido(content): texto, imagenes, videos, listas, etc. del elemento.
+2. Rellano(padding): espacio entre el contenido y el borde
+3. Borde (border): linea que encierra completamente el contenido y su relleno.
+4. Imagen de fondo:(backgroind-image): imagen que se muestrapor detras del contenido y el espacio de relleno
+5. Color de fondo (background-color): color que muestra por detras del contenido y el espacio de relleno
+6. Margen(margin): espacio libre entre la caja y las cajas adyacentes
+
+* Padding y margin son transparentes.
+* En el espacio ocupado por padding se muestra el color o imagen de fondo
+* En el espacio ocupado por margin se muestra el color oimagen de fondo de su elemento padre.
+* Si ningun elemento padre tiene definido un color o una imagen de fondo, se muestra el color o imagen de fondo de la pagina.
+* Si una caja define tanto un color como una imagen de fondo, la imagen tiene mas prioridad y se visualiza antes que el color
+* Si la imagen de fondo no cuvbre totalmente la caja del elemento o si la imagen tiene zonas transparentes, entonces se visualiza el color de fondo en dichas zonas
 
 
+**Ancho, alto**
+Las propiedades qwue controlan el ancho y el alto de una caja son width y heigth.
+
+Propiedades: **width/height**
+Significado: **ancho/alto de la caja**
+Valores: **<.numerico px>|<.numerico%>| inherit | auto**
+Aplicación: **elementos de bloque, imagenes y columnas de tabla
+
+numerico px: establece un ancho/alto fijo de la caja en pixeles
+numerico%: establace un ancho/alto fijo de la caja segun un porcentaje del ancho/alto del elemento padre.
+unherit: establece un ancho/alto fijo heredado del elemento padre.
+auto: es el valor por defecto y determina que el navegador debe calcular el ancho/alto teniendo en cuenta el espacio disponible en la pagina
+
+**Margin, Padding** 
+
+Propiedades: **margin, margin-top, margin-right, margin-botton, margin-left**
+Valores: **numerico px, em | numerico%|inherit|auto**
+Aplicación:**a todos los elementos(excepto margin-top y margin-botton)**
+
+**margin: 0 auto;** significa margen superior e inferior 0 y margen derecho e izquierdo automatico
 
 
+Propiedades: **padding, padding-top, padding-right, padding-botton, padding-left**
+Valores: **numerico px, em | numerico%|inherit|auto**
+Aplicación:**a todos los elementos(excepto padding-top y padding-botton)**
 
+**margin: 0 auto;** significa margen superior e inferior 0 y margen derecho e izquierdo automatico
+
+
+**Bordes**
+Se pueden establecer tres tipos de propiedades a los bordes: el ancho, el color y el estilo.
+
+Ancho > propiedades: **boder-width, border-top-width,...**
+Significado: ancho de borde ...
+Valores: px, em ..
+Aplicación: a todos los elementos

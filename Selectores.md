@@ -98,3 +98,11 @@ a[class~="externo"] { color: blue; }
 /* Selecciona todos los elementos de la página cuyo atributo
    "lang" empiece por "es", es decir, "es", "es-ES", "es-AR", etc. */
 *[lang|="es"] { color : red }
+
+###EJERCICIO SELECTORES 
+
+|![](http://i.gyazo.com/e9fccc6f68171c92cb4e01bd1d06b896.png)|
+|------------------------------------------------------------|
+
+|![](http://i.gyazo.com/0b67cc600dac1c378b3f2a4550ea72e1.png)|
+|------------------------------------------------------------|
